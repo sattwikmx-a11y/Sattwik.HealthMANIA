@@ -1,0 +1,18 @@
+{
+  "short_name": "HealthMANIA",
+  "name": "Sattwik.HealthMANIA Wellness & Medical Portal",
+  "description": "An interactive medical awareness, fitness chatbot, and personal wellness tracking application.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#050505",
+  "theme_color": "#db2777",
+  "display": "standalone",
+  "orientation": "portrait"
+}
